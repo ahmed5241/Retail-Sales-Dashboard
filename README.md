@@ -68,4 +68,4 @@ The dashboard includes:
 
 Ahmed Henedy
 
-Aspiring Data Analyst focused on Data Analysis, Power BI, and Business Intelligence.
+Junior Data Analyst focused on Data Analysis, Power BI, and Business Intelligence.
